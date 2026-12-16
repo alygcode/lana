@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eae7df" />
+    <meta name="description" content="Lana is an independent creative studio exploring the space between the digital and the deeply human. A little less ordinary. A little more feeling." />
+    <title>Lana — A little more feeling.</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Lana home">lana<span>®</span></a>
+      <span class="header-note">Independent by nature.<br />Human by design.</span>
+      <nav aria-label="Main navigation">
+        <a href="#studio">The studio <span class="nav-index">01</span></a>
+        <a href="#approach">Our approach <span class="nav-index">02</span></a>
+        <a class="contact-link" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-topline">
+          <span><i class="status-dot"></i> A CREATIVE STUDIO WITH FEELING</span>
+          <span class="hero-coordinate">EXPLORING THE SPACE IN BETWEEN</span>
+        </div>
+
+        <div class="glass-stage" id="glass-stage" aria-hidden="true">
+          <div class="hand-position" id="hand-position">
+            <div class="hand-aura"></div>
+            <img class="hand hand-distant" src="./assets/hand.svg" alt="" draggable="false" />
+            <img class="hand hand-contact" src="./assets/hand.svg" alt="" draggable="false" />
+            <div class="contact-light"></div>
+          </div>
+          <div class="glass-grain"></div>
+          <div class="touch-ring" id="touch-ring"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">LESS ORDINARY. MORE HUMAN.</p>
+          <h1 id="hero-title">A little<br />more <em>feeling.</em></h1>
+          <div class="hero-description">
+            <span class="small-cross" aria-hidden="true">+</span>
+            <p>Good design catches the eye.<br />Great design makes you feel something.<br />We’re here for the latter.</p>
+          </div>
+        </div>
+
+        <div class="interaction-guide">
+          <span class="guide-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 40" fill="none"><path d="M12 22V9a3 3 0 0 1 6 0v12-6a3 3 0 0 1 6 0v8-4a3 3 0 0 1 6 0v8c0 6-4 11-11 11h-1c-4 0-7-2-9-5L2 23c-2-3 2-6 4-4l6 6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M6 8a9 9 0 0 1 18 0" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="2 3"/></svg>
+          </span>
+          <p id="interaction-hint">There’s something on the other side.<br /><strong>Move to explore. Hold to get closer.</strong></p>
+        </div>
+
+        <div class="hero-footer">
+          <a class="scroll-link" href="#studio"><span class="scroll-arrow" aria-hidden="true">↓</span> A LITTLE FURTHER DOWN</a>
+          <span class="hero-caption">DIGITAL EXPERIENCES, WITH A HUMAN TOUCH.</span>
+          <button class="motion-button" id="motion-toggle" type="button" aria-pressed="false" aria-label="Pause hand animation"><span class="motion-icon" aria-hidden="true">Ⅱ</span> <span class="motion-label">PAUSE MOTION</span></button>
+        </div>
+        <span class="section-number" aria-hidden="true">001 — FEEL</span>
+      </section>
+
+      <section class="studio section-pad" id="studio" aria-labelledby="studio-title">
+        <div class="section-heading"><span class="eyebrow"><span class="orange-square"></span> THE STUDIO</span><span class="section-counter">(01 — 03)</span></div>
+        <div class="studio-layout">
+          <h2 id="studio-title">Not just seen.<br /><em>Felt.</em></h2>
+          <div class="studio-copy">
+            <p class="lead">In a world that moves fast,<br />we make things that stay with you.</p>
+            <p>We’re Lana. An independent creative studio working at the intersection of strategy, identity, and digital experience. We turn a little curiosity into something you can’t quite put your finger on. But you feel it.</p>
+            <a class="text-link" href="#approach">A closer look at how we think <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="material-study" aria-label="An original abstract study of translucent glass">
+          <div class="study-top"><span>MATERIAL STUDY — NO. 001</span><span>LIGHT / FORM / FEELING</span></div>
+          <div class="glass-object object-one"></div>
+          <div class="glass-object object-two"></div>
+          <span class="study-word">in between.</span>
+          <div class="study-bottom"><span>A different way of looking.</span><span>FIG. 01 ↗</span></div>
+        </div>
+      </section>
+
+      <section class="approach section-pad" id="approach" aria-labelledby="approach-title">
+        <div class="section-heading"><span class="eyebrow"><span class="orange-square"></span> OUR APPROACH</span><span class="section-counter">(02 — 03)</span></div>
+        <h2 id="approach-title">Thoughtful by nature.<br /><em>Unexpected by design.</em></h2>
+        <div class="principles">
+          <article><span class="principle-number">01 /</span><h3>Start with curiosity.</h3><p>Better questions make better beginnings. We look closer, listen longer, and find what makes you, you.</p><span class="principle-tags">STRATEGY & DIRECTION</span></article>
+          <article><span class="principle-number">02 /</span><h3>Make it mean something.</h3><p>Beautiful is only the beginning. We shape identities with a point of view and a reason to exist.</p><span class="principle-tags">IDENTITY & ART DIRECTION</span></article>
+          <article><span class="principle-number">03 /</span><h3>Leave a feeling.</h3><p>From the smallest interaction to the whole experience, we create digital things that feel distinctly human.</p><span class="principle-tags">DESIGN & DEVELOPMENT</span></article>
+        </div>
+      </section>
+
+      <section class="contact section-pad" id="contact" aria-labelledby="contact-title">
+        <div class="section-heading"><span class="eyebrow"><span class="orange-square"></span> SOMETHING GOOD STARTS HERE</span><span class="section-counter">(03 — 03)</span></div>
+        <p class="contact-intro">Have a thought, a project, or a good feeling?</p>
+        <h2 id="contact-title">Let’s make<br /><em>something matter.</em></h2>
+        <a class="contact-cta" href="mailto:hello@lana.example">Say hello <span aria-hidden="true">↗</span></a>
+        <div class="contact-footer"><a class="wordmark" href="#home" aria-label="Lana, back to top">lana<span>®</span></a><span>INDEPENDENT BY NATURE. HUMAN BY DESIGN.</span><a href="#home">BACK TO THE FEELING ↑</a><span>© <span id="year">2026</span> LANA</span></div>
+      </section>
+    </main>
+  </body>
+</html>
